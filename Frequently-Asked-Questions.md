@@ -1,4 +1,4 @@
-These are some frequently asked questions, and a few pre-emptive answers to help new-comers out. Feel free to direct people here, but try to be polite - we've all been new sometime!
+These are some frequently asked questions, and a few pre-emptive answers to help new-comers out. Feel free to direct people here, but try to be polite - we've all been new somewhere!
 
 * [Icons](#icons)
   * [Can the System Indicator icon be changed?](#can-the-system-indicator-icon-be-changed)
