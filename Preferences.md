@@ -1,5 +1,4 @@
-The following options are available in the extension preferences and are
-explained here in greater detail to users requiring more information:
+The following options are available in the extension preferences and are explained here in greater detail to users requiring more information.
 
 ### Device Indicators
 **Controls available via Indicators or the User Menu**
@@ -53,6 +52,7 @@ This is just a convenience button which will open the settings for the currently
     
 If true, the extension will enable some debug features and print verbosely to the log. The enabled features provide no extra functionality to regular users. More information is available in the [Debugging](Debugging) page.
 
+[extension-preferences]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/extension-preferences.png
 [device-indicator-menu]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-indicator-menu.png
 [device-user-menu-menu]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-user-menu-menu.png
 [device-user-menu-enable]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-user-menu-enable.png
