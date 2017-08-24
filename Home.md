@@ -1,7 +1,6 @@
 **Welcome to the Extension Wiki!**
 
-This extension provides integration for KDE Connect and or MConnect in Gnome
-Shell, making use of as many *stock* resources as possible.
+This extension integrates KDE Connect and/or MConnect into Gnome Shell.
 
 [KDE Connect][kde-connect] uses an [Android app][android-app] and a desktop server to securely exchange data, allowing file sharing, notification forwarding, sending of text messages and many other features.
 
