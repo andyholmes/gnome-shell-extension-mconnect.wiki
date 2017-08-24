@@ -1,5 +1,3 @@
-# Extension Preferences
-
 The following options are available in the extension preferences and are
 explained here in greater detail to users requiring more information:
 
