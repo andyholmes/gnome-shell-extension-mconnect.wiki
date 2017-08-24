@@ -29,6 +29,8 @@ While devices that are paired *and* online will always be displayed, you may cho
     
 If enabled, a submenu will be added to the Nautilus context menu, listing the names of devices that are online, paired and have the "Share and receive" plugin enabled. Clicking on a device will send the currently selected files to that device. More information is available in the [Nautilus Integration](Nautilus-Integration) page.
 
+![Nautilus Integration][nautilus-integration]
+
 ### Service Auto-Start
 **Start the service automatically and restart if stopped**
 
@@ -54,3 +56,4 @@ If true, the extension will enable some debug features and print verbosely to th
 [device-indicator-menu]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-indicator-menu.png
 [device-user-menu-menu]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-user-menu-menu.png
 [device-user-menu-enable]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-user-menu-enable.png
+[nautilus-integration]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/nautilus-integration.png
