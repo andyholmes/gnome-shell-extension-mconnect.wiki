@@ -5,8 +5,12 @@ explained here in greater detail to users requiring more information:
 **Controls available via Indicators or the User Menu**
 
 If enabled, each device will be given an indicator with an icon that represents the device type (smartphone, tablet or laptop) with an indication of its current state (this may be a colour or an emblem, depending on the icon theme). Controls for the device will be in popup menu available by clicking on the icon.
+
+![Device Indicator Menu][device-indicator-menu]
      
 If disabled, the same menu found in the indicator popup will instead appear in the *Mobile Devices* submenu found in the Gnome Shell User Menu. This is the menu on the far right of the panel where Session Controls, Wi-Fi, Location and other services are found.
+
+![Device User Menu Entry][device-user-menu-menu]
 
 ### Device Auto-Mount
 **Automatically mount devices that support it**
@@ -35,7 +39,7 @@ When the extension is enabled, the service will be automatically started if it i
 ### Service Provider
 **The service providing devices**
 
-This option determines whether to use [KDE Connect](#kde-connect) or [MConnect](#mconnect) to provide access to devices. Please see the descriptions above for installation and current support status.
+This option determines whether to use KDE Connect or MConnect as a backend to provide access to devices. More information about current status and supported features is available in the [Installation](Installation) page.
 
 ### Service Settings
 **Open the settings for the current service**
@@ -55,3 +59,6 @@ Follow these steps to start debugging `sms.js` or `share.js`:
     gjs sms.js --device=<device-id>
         
 You may run either program with the --help flag to see all options.
+
+[device-indicator-menu]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-indicator-menu.png
+[device-user-menu-menu]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/device-user-menu-menu.png
