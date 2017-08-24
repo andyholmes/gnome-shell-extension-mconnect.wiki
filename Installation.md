@@ -1,4 +1,4 @@
-A earlier version of the extension is now available on the official website, however, the [latest stable release][latest] available in the releases page is recommended.
+The extension is now available on the [official extension website][ego]! The *latest* stable release can always be found in the [releases page][releases].
 
 The master branch of this repository is usually fairly stable, but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
 
@@ -10,6 +10,8 @@ The master branch of this repository is usually fairly stable, but may contain s
 ## Dependencies
 
 The extension is tested with Gnome Shell 3.24.x and has been reported working on 3.18.x. Other recent versions may also work; please report your results. In order to use this extension, you must also install either KDE Connect or MConnect.
+
+For dependencies for ***optional*** features, please see the [Nautilus Integration](Nautilus-Integration) and the [SMS](SMS) pages in the Wiki.
 
 ### KDE Connect
 
@@ -40,5 +42,5 @@ If you have installed MConnect as a package or it is in your `PATH`, it can eith
 
     ./mconnect -d
 
-
-[latest]: https://github.com/andyholmes/gnome-shell-extension-mconnect/releases/tag/v11
+[ego]: https://extensions.gnome.org/extension/1272/mconnect/
+[releases]: https://github.com/andyholmes/gnome-shell-extension-mconnect/releases
