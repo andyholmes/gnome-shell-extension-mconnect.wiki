@@ -1,0 +1,1 @@
+Some details about the differences between KDE Connect and MConnect, as well as information of current status.
