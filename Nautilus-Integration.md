@@ -5,7 +5,7 @@ Nautilus integration is an ***optional*** feature and requires:
 * Nautilus Python Bindings (eg. python-nautilus)
 * Nautilus GIR (eg. gir1.2-nautilus-3.0)
 
-See the [Contributing](#contributing) page for guidelines about contributing support for other file managers.
+See the [Contributing](Contributing) page for guidelines about contributing support for other file managers.
 
 ### Technical Details
 
