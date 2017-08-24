@@ -1,3 +1,5 @@
+### General Debugging
+
 Once you have enabled [debug mode](Preferences#debug-mode) in the extension preferences, basic output can be viewed by running the following command in an open terminal:
 
 ```
