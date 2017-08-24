@@ -10,7 +10,7 @@ No, unfortunately the only content you can send is text. Your best option in thi
 
 ### Can I reply to incoming messages like in KDE?
 
-No, this functionality is handled internally by KDE Connect, which [according to the source code](https://github.com/KDE/kdeconnect-kde/blob/5f0173f4699d120a065e9cd7ce72d4a4860a5bc4/plugins/telephony/telephonyplugin.cpp#L49-L60) should already pass incoming messages to the telepathy framework, only falling back to notifications if that fails. Although Gnome Shell has a [built in telepathy client](https://github.com/GNOME/gnome-shell/blob/master/js/ui/components/telepathyClient.js), this doesn't seem to work.
+No, this functionality is handled internally by KDE Connect. According to the [source code](https://github.com/KDE/kdeconnect-kde/blob/master/plugins/telephony/telephonyplugin.cpp#L49-L60) KDE Connect should pass incoming messages to the telepathy framework, but although Gnome Shell has a [built in telepathy client](https://github.com/GNOME/gnome-shell/blob/master/js/ui/components/telepathyClient.js), this doesn't seem to be compatible.
 
 Additionally, the only way to distinguish the difference between regular notifications and SMS notifications is by reading the `internalId` property and searching for an instance of `sms`. From here it is possible read the `ticker` property which could appear one of two ways:
 
