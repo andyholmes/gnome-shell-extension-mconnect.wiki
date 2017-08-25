@@ -17,6 +17,8 @@ If disabled, the same menu found in the indicator popup will instead appear in t
 When enabled, any device with the "Remote filesystem browser" (aka SFTP) plugin enabled will be automatically mounted, either when it becomes paired and connected or when the plugin is enabled.
     
 This has a few results. Any delay when pressing the *Remote Folder* icon in the device menu should be removed, and additionally, the device *may* maintain a more resilient connection. **Be warned**, this may result in a wake-lock on your device and negatively affect battery life.
+
+**See also:** [Device Mounting](Installation#device-mounting) in the dependencies section of the installation page.
     
 ### Device Visibility
 **Display devices in offline and unpaired states**
