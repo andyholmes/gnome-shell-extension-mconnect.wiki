@@ -50,4 +50,5 @@ Users of some distributions, Arch-based in particular, have reported that `sshfs
 
 [ego]: https://extensions.gnome.org/extension/1272/mconnect/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-mconnect/releases
+[dbus-support]: https://github.com/bboozzoo/mconnect/tree/bboozzoo/dbus-support
 [sftp-bugs]: https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp
