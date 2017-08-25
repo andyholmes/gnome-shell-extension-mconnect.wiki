@@ -18,7 +18,7 @@ Yes, but only by adding an icon named `device-link-symbolic` to your current ico
 This is hotly debated topic, largely due to the lack of standardised icons for mobile devices and related tasks like sending SMS messages. Feel free to join the ongoing discussion in [Issue #19](../issues/19).
 
 ## SMS Messaging
-There is more detailed information about the SMS Application and SMS in general in the [SMS Wiki Page](SMS)
+There is more detailed information about SMS support in the [SMS Page](SMS) of the Wiki.
 ### Can I send messages to multiple people?
 
 Yes, separate the contacts and/or phone numbers with a semi-colon (`;`).
