@@ -42,5 +42,12 @@ If you have installed MConnect as a package or it is in your `PATH`, it can eith
 
     ./mconnect -d
 
+### Device Mounting
+
+Mounting devices in KDE Connect is known to contain [bugs][sftp-bugs], while mounting devices in MConnect is not yet supported.
+
+Users of some distributions, Arch-based in particular, have reported that `sshfs` is not marked as a dependancy for KDE Connect and must be installed manually.
+
 [ego]: https://extensions.gnome.org/extension/1272/mconnect/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-mconnect/releases
+[sftp-bugs]: https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp
