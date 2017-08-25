@@ -1,4 +1,4 @@
-The extension is now available on the [official extension website][ego]! The *latest* stable release can always be found in the [releases page][releases].
+The extension is now available on the [official extension website][ego]! The ***latest stable release*** can always be found in the [releases page][releases].
 
 The master branch of this repository is usually fairly stable, but may contain some features still in development or unpolished user interface elements. If that's okay, you can build and install from git with [Meson](http://mesonbuild.com):
 
