@@ -1,5 +1,26 @@
-The following options are available in the extension preferences and are explained here in greater detail to users requiring more information.
+Table of Contents:
 
+* [General Page](#general)
+  * [Appearance Section](#appearance)
+    * [Device Indicators](#device-indicators)
+    * [Device Visibility](#device-visibility)
+  * [Files Section](#files)
+    * [Device Auto-Mount](#device-auto-mount)
+    * [Nautilus Integration](#nautilus-integration)
+* [Keyboard Page](#keyboard)
+  * [Keyboard Shortcuts Section](#keyboard-shortcuts)
+    * [Extension Shortcuts](#extension-shortcuts)
+    * [Device Shortcuts](#device-shortcuts)
+* [Advanced Page](#advanced)
+  * [Service Section](#debug-mode)
+    * [Service Provider](#service-provider)
+    * [Service Auto-Start](#service-auto-start)
+    * [Service Settings](#service-settings)
+  * [Development Section](#development)
+    * [Debug Mode](#debug-mode)
+
+# General
+## Appearance
 ### Device Indicators
 **Controls available via Indicators or the User Menu**
 
@@ -10,7 +31,13 @@ If enabled, each device will be given an indicator with an icon that represents 
 If disabled, the same menu found in the indicator popup will instead appear in the *Mobile Devices* submenu found in the Gnome Shell User Menu. This is the menu on the far right of the panel where Session Controls, Wi-Fi, Location and other services are found.
 
 ![Device User Menu Entry][device-user-menu-menu]
+    
+### Device Visibility
+**Display devices in offline and unpaired states**
 
+While devices that are paired *and* online will always be displayed, you may choose whether or not to display devices that are Offline or Unpaired. This does not affect any connection they have to the backend service.
+
+## Files
 ### Device Auto-Mount
 **Automatically mount devices that support it**
 
@@ -20,17 +47,42 @@ This has a few results. Any delay when pressing the *Remote Folder* icon in the 
 
 **See also:** [Device Mounting](Installation#device-mounting) in the dependencies section of the installation page.
     
-### Device Visibility
-**Display devices in offline and unpaired states**
-
-While devices that are paired *and* online will always be displayed, you may choose whether or not to display devices that are Offline or Unpaired. This does not affect any connection they have to the backend service.
-    
 ### Nautilus Integration
 **Send files from the file browser context menu**
     
 If enabled, a submenu will be added to the Nautilus context menu, listing the names of devices that are online, paired and have the "Share and receive" plugin enabled. Clicking on a device will send the currently selected files to that device. More information is available in the [Nautilus Integration](Nautilus-Integration) page.
 
 ![Nautilus Integration][nautilus-integration]
+
+# Keyboard
+## Keyboard Shortcuts
+**Activate extension and device functions with hotkeys**
+
+You may assign keyboard shortcuts to most extension capabilities, including global functions such as *Discover Devices* in the *Mobile Devices* menu as well as per-device functions such as *Send SMS* in the *Device Menu*.
+
+By default all keybindings are unset to avoid conflicts with existing desktop shortcuts.
+
+### Extension Shortcuts
+
+* **Open extension menu** - Open the *Mobile Devices* submenu in the Shell User Menu
+* **Discover Devices** - Same as in the *Mobile Devices* menu
+* **Open extension preferences** - Same as in the *Mobile Devices* menu
+* **Open service settings** - Same as in the *Extension Preferences*
+
+### Device Shortcuts
+  * **Open device menu** - Open the indicator menu if [Device Indicators](#device-indicators) is enabled, otherwise open the *Mobile Devices* submenu
+  * **Send SMS** - Open a new SMS window
+  * **Locate Device** - Locate the device by causing it to ring
+  * **Browse Files** - Open the device menu, mount the device and expand the directory list
+  * **Send Files** - Open a File Chooser Dialog for selecting files to send to the device
+  * **Pair/Reconnect** - Send a pair request if unpaired, or try reconnecting with the device
+
+# Advanced
+## Service
+### Service Provider
+**The service providing devices**
+
+This option determines whether to use KDE Connect or MConnect as a backend to provide access to devices. More information about current status and supported features is available in the [Installation](Installation) page.
 
 ### Service Auto-Start
 **Start the service automatically and restart if stopped**
@@ -39,16 +91,12 @@ When the extension is enabled, the service will be automatically started if it i
 
 ![Device User Menu Entry][device-user-menu-enable]
 
-### Service Provider
-**The service providing devices**
-
-This option determines whether to use KDE Connect or MConnect as a backend to provide access to devices. More information about current status and supported features is available in the [Installation](Installation) page.
-
 ### Service Settings
 **Open the settings for the current service**
 
 This is just a convenience button which will open the settings for the currently selected service provider. For KDE Connect it will open the *System Settings Module*, while for MConnect it will use `xdg-open` to open `~/.config/mconnect/mconnect.conf` in your default text editor.
-    
+
+## Development
 ### Debug Mode
 **Enable debug features and logging**
     
