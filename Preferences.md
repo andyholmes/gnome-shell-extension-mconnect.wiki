@@ -56,11 +56,19 @@ If enabled, a submenu will be added to the Nautilus context menu, listing the na
 
 # Keyboard
 ## Keyboard Shortcuts
-**Activate extension and device functions with hotkeys**
 
-You may assign keyboard shortcuts to most extension capabilities, including global functions such as *Discover Devices* in the *Mobile Devices* menu as well as per-device functions such as *Send SMS* in the *Device Menu*.
+Keyboard shortcuts can be assigned to extension capabilities (such as *Discover Devices*) as well as device capabilities (such as *Send SMS*) on a device-by-device basis.
 
-By default all keybindings are unset to avoid conflicts with existing desktop shortcuts.
+In an attempt to avoid shortcut conflicts:
+
+* All keyboard shortcuts are unset by default
+* A keyboard shortcut will be unset if the same shortcut is later requested for a different extension function
+* A keyboard shortcut will be rejected if it has been registered by a native Gnome application
+
+***However***
+
+* A keyboard shortcut set in Gnome Control Center *will* override an extension shortcut **without warning**
+* A keyboard shortcut set in the extension *will* override a shortcut in non-native applications **without warning** (eg. Google Chrome) 
 
 ### Extension Shortcuts
 
