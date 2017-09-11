@@ -26,7 +26,7 @@ Contacts integration and auto-completion is offered as an ***optional*** feature
   * Fedora: `libgdata`
   * Ubuntu: `gir1.2-gdata-0.0`
 
-Please note, this feature is difficult to test for all possible account types, so please [open a new issue][new-issue] if you encounter any problems or accounts that seem unsupported.
+Please note, this feature is difficult to test for all possible account types. If you encounter problems or accounts that seem unsupported, please follow the instructions in the [Debugging](Debugging#debugging-folks-contacts-integration) page of the Wiki and [open a new issue][new-issue].
 
 ### Two-Way Conversations
 
