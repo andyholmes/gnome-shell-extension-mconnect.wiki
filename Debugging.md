@@ -74,11 +74,29 @@ Application Options:
 $ gjs sms.js --device=5dd3aea571d9f746
 ```
 
+### Debugging Folks Contact Integration
+
+Folks integration relies on a Python shim written by [@hugosenari][hugosenari]. First ensure you have all the [required dependencies](SMS#contacts-auto-complete) installed. If you are still encountering problems with contact integration, the Python shim can be executed directly with the following command:
+
+```
+$ python3 ~/.local/share/gnome-shell/extensions/mconnect@andyholmes.github.io/folks.py
+```
+
+The script should output a list of contacts in the format:
+
+```
+Ghostbusters	555-2368	work
+```
+
+If it does not, please [open a new issue][new-issue] and include any errors printed to the console.
+
 ### Debugging DBus
 
 The easiest way to debug the DBus interface of either KDE Connect or MConnect is using [D-Feet][dfeet], which should be available from your distribution's package manager. This can give you a lot of useful information to aid in tracking down problems, and can even let you execute some commands directly.
 
 ![D-Feet showing the KDE Connect DBus Interface][dfeet-kdeconnect]
 
+[hugosenari]: https://github.com/hugosenari
+[new-issue]: ../../issues/new
 [dfeet]: https://wiki.gnome.org/Apps/DFeet
 [dfeet-kdeconnect]: https://github.com/andyholmes/gnome-shell-extension-mconnect/blob/master/extra/dfeet-kdeconnect.png
