@@ -9,13 +9,22 @@ Sending SMS messages straight from your desktop is a desirable feature for most 
 Contacts integration and auto-completion is offered as an ***optional*** feature that supports either [Folks][folks] and/or [Gnome Online Accounts][goa] and requires:
 
 * Any account in a service supported by Folks (eg. Gnome Online Accounts, Evolution)
-* Folks GIR (eg. gir1.2-folks-0.6)
+* Folks GIR
+  * Fedora: `folks`
+  * Ubuntu: `gir1.2-folks-0.6`
+* GLib Development files
+  * Fedora: `glib2-devel`
+  * Ubuntu: `glib2.0-dev`
 
 ***OR***
 
 * A Google account authenticated in Gnome Online Accounts
-* Gnome Online Accounts GIR (eg. gir1.2-goa-1.0)
-* GData GIR (eg. gir1.2-gdata-0.0)
+* Gnome Online Accounts GIR
+  * Fedora: `gnome-online-accounts`
+  * Ubuntu: `gir1.2-goa-1.0`
+* GData GIR
+  * Fedora: `libgdata`
+  * Ubuntu: `gir1.2-gdata-0.0`
 
 Please note, this feature is difficult to test for all possible account types, so please [open a new issue][new-issue] if you encounter any problems or accounts that seem unsupported.
 
