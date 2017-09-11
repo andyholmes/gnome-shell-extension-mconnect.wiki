@@ -2,8 +2,12 @@
 
 Nautilus integration is an ***optional*** feature and requires:
 
-* Nautilus Python Bindings (eg. python-nautilus)
-* Nautilus GIR (eg. gir1.2-nautilus-3.0)
+* Nautilus Python Bindings
+  * Fedora: `nautilus-python`
+  * Ubuntu: `python-nautilus`
+* Nautilus GIR
+  * Fedora: `nautilus-extensions`
+  * Ubuntu: `gir1.2-nautilus-3.0`
 
 See the [Contributing](Contributing) page for guidelines about contributing support for other file managers.
 
