@@ -19,22 +19,21 @@ KDE Connect is the most supported backend, but will require about ~500MB of KDE 
 
 ### MConnect
 
-As of August 2017, MConnect is in an early stage of development. If you have experience with Vala, consider contributing to the project. Currently MConnect supports:
+As of September 2017, MConnect is still under heavy development. If you have experience with Vala, consider contributing to the project. Currently MConnect supports:
 
 * Pairing and unpairing with devices
 * Sending and receiving notifications (automatically handled by MConnect)
 * Monitoring battery level and charging state
 
-MConnect support relies on the [dbus-support branch][dbus-support] and must be
-built from git. See the [repository][dbus-support] for dependencies.
+MConnect is currently unpackaged by distributions and must be built from git. See the [README][readme] in the repository for build dependencies.
 
-    git clone -b bboozzoo/dbus-support https://github.com/bboozzoo/mconnect.git
+    git clone https://github.com/bboozzoo/mconnect.git
     cd mconnect
     autoreconf -if 
     ./configure --prefix=/usr
     make
     
-Once you have run `make` you may install it cleanly as a package if `checkinstall` is available:
+Once you have run `make` you may build a package and install it cleanly if `checkinstall` is available:
 
     sudo checkinstall --type=<slackware|rpm|debian>
     
@@ -50,5 +49,5 @@ Users of some distributions, Arch-based in particular, have reported that `sshfs
 
 [ego]: https://extensions.gnome.org/extension/1272/mconnect/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-mconnect/releases
-[dbus-support]: https://github.com/bboozzoo/mconnect/tree/bboozzoo/dbus-support
+[readme]: https://github.com/bboozzoo/mconnect/blob/master/README.md
 [sftp-bugs]: https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp
