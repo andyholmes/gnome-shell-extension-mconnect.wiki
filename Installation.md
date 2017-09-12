@@ -25,13 +25,34 @@ As of September 2017, MConnect is still under heavy development. If you have exp
 * Sending and receiving notifications (automatically handled by MConnect)
 * Monitoring battery level and charging state
 
-MConnect is currently unpackaged by distributions and must be built from git. See the [README][readme] in the repository for build dependencies.
+MConnect is currently unpackaged by distributions and must be built from git. The README in the [mconnect repository][mconnect-repository] is the best place to check for build instructions. Below is an **unverified** list of dependencies for building for a few common distributions.
 
-    git clone https://github.com/bboozzoo/mconnect.git
-    cd mconnect
-    autoreconf -if 
-    ./configure --prefix=/usr
-    make
+| Arch                  | Fedora                      | Ubuntu                 |
+|-----------------------|-----------------------------|------------------------|
+| base-devel            |                             |                        |
+| automake              | automake                    | automake               |
+| autoconf              | autoconf                    | autoconf               |
+| libtool               | libtool                     | libtool                |
+| pkg-config            | pkgconfig                   | pkgconfig              |
+| vala                  | vala                        | valac                  |
+| gobject-introspection | gobject-introspection-devel | libgirepository1.0-dev |
+| json-glib             | json-glib-devel             | libjson-glib-dev       |
+| libgee                | libgee-devel                | libgee-0.8-dev         |
+| openssl               | openssl-devel               | libssl-dev             |
+| libnotify             | libnotify-devel             | libnotify-dev          |
+| gtk3                  | gtk3-devel                  | libgtk-3-dev           |
+| glib2                 | glib2-devel                 | libglib2.0-dev         |
+| at-spi2-core          | at-spi2-core-devel          | libatspi2.0-dev        |
+
+Once you have the required dependencies installed, you can build the project like this:
+
+```
+git clone https://github.com/bboozzoo/mconnect.git
+cd mconnect
+autoreconf -if 
+./configure --prefix=/usr
+make
+```
     
 Once you have run `make` you may build a package and install it cleanly if `checkinstall` is available:
 
@@ -49,5 +70,5 @@ Users of some distributions, Arch-based in particular, have reported that `sshfs
 
 [ego]: https://extensions.gnome.org/extension/1272/mconnect/
 [releases]: https://github.com/andyholmes/gnome-shell-extension-mconnect/releases
-[readme]: https://github.com/bboozzoo/mconnect/blob/master/README.md
+[mconnect-repository]: https://github.com/bboozzoo/mconnect
 [sftp-bugs]: https://bugs.kde.org/buglist.cgi?quicksearch=kdeconnect%20sftp
